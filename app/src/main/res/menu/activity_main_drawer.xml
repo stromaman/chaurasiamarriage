@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_baseline_home_24"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_gallery"
+            android:icon="@drawable/ic_baseline_group_24"
+            android:title="Partner Preferences" />
+        <item
+            android:id="@+id/search"
+            android:icon="@drawable/ic_baseline_search_24"
+            android:title="Search" />
+
+        <item
+            android:id="@+id/nav_slideshow"
+            android:icon="@drawable/ic_baseline_person_search_24"
+            android:title="Search By Profile Id" />
+
+        <item
+            android:id="@+id/matches"
+            android:icon="@drawable/ic_baseline_group_24"
+            android:title="Matches  +" />
+
+        <item
+            android:id="@+id/Just_joined"
+            android:title="Just Joined Matches" />
+
+        <item
+            android:id="@+id/daily_recommendation"
+            android:title="Daily Recommendation" />
+
+        <item
+            android:id="@+id/match_of_the_day"
+            android:title="Match Of The Day" />
+
+        <item
+            android:id="@+id/profile_viewed"
+            android:title="Profile Viewed" />
+
+        <item
+            android:id="@+id/nearby_matches"
+            android:icon="@drawable/ic_baseline_location_on_24"
+            android:title="Nearby Matches" />
+
+        <item
+            android:id="@+id/paid_matches"
+            android:icon="@drawable/ic_baseline_star_24"
+            android:title="eAdvantage Matches" />
+
+        <item
+            android:id="@+id/contacts"
+            android:icon="@drawable/ic_baseline_contact_page_24"
+            android:title="Contact  +" />
+
+        <item
+            android:id="@+id/interest_received"
+            android:title="Interests Received" />
+
+        <item
+            android:id="@+id/interest_sent"
+            android:title="Interests Sent" />
+
+        <item
+            android:id="@+id/shortlisted"
+            android:title="ShortListed Match" />
+
+        <item
+            android:id="@+id/all_acceptance"
+            android:title="All Acceptances" />
+
+        <item
+            android:id="@+id/declined_members"
+            android:title="Declined Members" />
+
+        <item
+            android:id="@+id/blocked_ignored"
+            android:title="Blocked/Ignored" />
+
+
+        <item
+            android:id="@+id/chat"
+            android:icon="@drawable/ic_message"
+            android:title="Chat" />
+
+        <item
+            android:id="@+id/phonebook"
+            android:icon="@drawable/ic_baseline_contact_page_24"
+            android:title="PhoneBook" />
+
+        <item
+            android:id="@+id/profile_visitors"
+            android:icon="@drawable/ic_baseline_visibility_24"
+            android:title="Profile Visitors" />
+
+        <item
+            android:id="@+id/success_story"
+            android:icon="@drawable/ic_baseline_touch_app_24"
+            android:title="Success Stories" />
+
+        <item
+            android:id="@+id/rating"
+            android:icon="@drawable/ic_baseline_star_24"
+            android:title="Rate Us" />
+
+        <item
+            android:id="@+id/settings"
+            android:icon="@drawable/ic_baseline_settings_24"
+            android:title="Settings" />
+
+        <item
+            android:id="@+id/privacy_policy"
+            android:icon="@drawable/ic_baseline_verified_user_24"
+            android:title="Privacy Policy" />
+
+        <item
+            android:id="@+id/about_us"
+            android:icon="@drawable/ic_baseline_info_24"
+            android:title="About Us" />
+
+        <item
+            android:id="@+id/terms_conditions"
+            android:icon="@drawable/ic_baseline_contact_page_24"
+            android:title="Terms &amp; Condition" />
+
+        <item
+            android:id="@+id/report_problem"
+            android:icon="@drawable/ic_baseline_support_agent_24"
+            android:title="Report Problem" />
+
+        <item
+            android:id="@+id/contact_us"
+            android:icon="@drawable/building"
+            android:title="Contact Us" />
+
+        <item
+            android:id="@+id/faq"
+            android:icon="@drawable/helpsupport"
+            android:title="FAQ &amp; Support" />
+
+        <item
+            android:id="@+id/logout"
+            android:icon="@drawable/ic_baseline_logout_24"
+            android:title="Logout" />
+
+        <item
+            android:title="" />
+    </group>
+
+
+</menu>

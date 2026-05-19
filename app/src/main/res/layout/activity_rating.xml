@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#600080"
+    tools:context=".UI.Activity.RatingActivity">
+
+    <ImageView
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:layout_margin="20dp"
+        android:onClick="callBackPressed"
+        android:src="@drawable/ic_baseline_close_24"
+        app:tint="@color/white" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_centerInParent="true">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How do you rate Pranay Bandhan App Experience?"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:layout_margin="25dp"/>
+
+        <RatingBar
+            android:id="@+id/rating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/text"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:numStars="5"
+            android:rating="1"
+            android:layout_marginBottom="30dp"
+            android:layout_gravity="center"/>
+
+        <TextView
+            android:id="@+id/text1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="I LOVE IT"
+            android:layout_margin="20dp"
+            android:layout_gravity="center_horizontal"
+            android:textColor="@color/black"
+            android:paddingStart="30dp"
+            android:paddingEnd="30dp"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:background="#F89BBA"/>
+
+        <TextView
+            android:id="@+id/text2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NEEDS IMPROVEMENT"
+            android:layout_margin="0dp"
+            android:layout_gravity="center_horizontal"
+            android:textColor="@color/black"
+            android:paddingStart="30dp"
+            android:paddingEnd="30dp"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:background="#ffffff"/>
+
+        <com.skydoves.elasticviews.ElasticButton
+            android:id="@+id/submitBtn"
+            android:layout_width="150dp"
+            android:layout_height="40dp"
+            android:text="Submit"
+            android:layout_gravity="center"
+            android:layout_marginTop="30dp"
+            android:background="#E91E63"
+            android:textColor="@color/white"
+            app:button_cornerRadius="5dp"
+            android:gravity="center"/>
+    </LinearLayout>
+
+
+    <ProgressBar
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/loader"
+        android:layout_centerInParent="true"
+        android:visibility="gone"/>
+</RelativeLayout>

@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".UI.Activity.RegistrationActivity3">
+
+    <LinearLayout
+        android:id="@+id/social_details"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="#8c2b72"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_gravity="center"
+                android:layout_marginLeft="10dp"
+                android:src="@drawable/arrow" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginLeft="15dp"
+                android:text="Social Details"
+                android:textColor="#ffffff"
+                android:textSize="20dp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginEnd="30dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Marital Status*"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="13dp" />
+
+                    <TextView
+                        android:id="@+id/marital_status"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:height="40dp"
+                        android:singleLine="true"
+                        android:clickable="true"
+                        android:editable="false"
+                        android:hint="--Select Marital Status--"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="5dp"
+                        android:enabled="false"
+                        android:textSize="16dp"/>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#777777"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginEnd="10dp"/>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/children_Lay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginEnd="30dp"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Have Children"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="13dp" />
+
+                    <TextView
+                        android:id="@+id/have_children"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:height="40dp"
+                        android:singleLine="true"
+                        android:clickable="true"
+                        android:editable="false"
+                        android:hint="--Select Marital Status--"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="5dp"
+                        android:textSize="16dp"/>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#777777"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginEnd="10dp"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginEnd="30dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Mother Tounge*"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="13dp" />
+
+                    <TextView
+                        android:id="@+id/mother_tongue"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:height="40dp"
+                        android:singleLine="true"
+                        android:clickable="true"
+                        android:editable="false"
+                        android:hint="--Select Mother Tongue--"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="5dp"
+                        android:enabled="false"
+                        android:textSize="16dp"/>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#777777"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginEnd="10dp"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginEnd="30dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Religion*"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="13dp" />
+
+                    <TextView
+                        android:id="@+id/religion"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:height="40dp"
+                        android:singleLine="true"
+                        android:clickable="true"
+                        android:editable="false"
+                        android:hint="--Select Religion--"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="5dp"
+                        android:enabled="false"
+                        android:textSize="16dp"/>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#777777"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginEnd="10dp"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/cast_lay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginEnd="30dp"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Caste"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="13dp" />
+
+                    <TextView
+                        android:id="@+id/cast"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:height="40dp"
+                        android:singleLine="true"
+                        android:clickable="true"
+                        android:editable="false"
+                        android:hint="--Select Caste--"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="5dp"
+                        android:textSize="16dp"/>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#777777"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginEnd="10dp"/>
+                </LinearLayout>
+
+                <CheckBox
+                    android:id="@+id/checkbox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Caste no bar\nI am open to marry people of all cast"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginEnd="30dp"
+                    android:visibility="gone"/>
+
+                <LinearLayout
+                    android:id="@+id/subcast_lay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginEnd="30dp"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sub Cast"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="13dp" />
+
+                    <TextView
+                        android:id="@+id/sub_cast"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:height="40dp"
+                        android:singleLine="true"
+                        android:clickable="true"
+                        android:editable="false"
+                        android:hint="--Select subcast--"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="5dp"
+                        android:textSize="16dp"/>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#777777"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginEnd="10dp"/>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/sect_lay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginEnd="30dp"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sect"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="13dp" />
+
+                    <TextView
+                        android:id="@+id/sect"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:height="40dp"
+                        android:singleLine="true"
+                        android:clickable="true"
+                        android:editable="false"
+                        android:hint="--Select Sect--"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="5dp"
+                        android:textSize="16dp"/>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#777777"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginEnd="10dp"/>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/jammat_lay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginEnd="30dp"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Jammat"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="13dp" />
+
+                    <TextView
+                        android:id="@+id/jammat"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:height="40dp"
+                        android:singleLine="true"
+                        android:clickable="true"
+                        android:editable="false"
+                        android:hint="--Select Jammat--"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="5dp"
+                        android:textSize="16dp"/>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#777777"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginEnd="10dp"/>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/horoscope_lay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginEnd="30dp"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Horoscope"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="13dp" />
+
+                    <TextView
+                        android:id="@+id/horoscope"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:height="40dp"
+                        android:singleLine="true"
+                        android:clickable="false"
+                        android:editable="false"
+                        android:hint="--Select--"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="5dp"
+                        android:textSize="16dp"/>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#777777"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginEnd="10dp"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/manglik_lay"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginEnd="30dp"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Manglik"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:textSize="13dp" />
+
+                    <TextView
+                        android:id="@+id/manglik"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:height="40dp"
+                        android:singleLine="true"
+                        android:clickable="true"
+                        android:editable="false"
+                        android:hint="--Select--"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="5dp"
+                        android:textSize="16dp"/>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#777777"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginEnd="10dp"/>
+                </LinearLayout>
+
+
+                <com.skydoves.elasticviews.ElasticImageView
+                    android:id="@+id/next_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginTop="50dp"
+                    android:layout_marginEnd="30dp"
+                    android:layout_marginBottom="40dp"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/next" />
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+    </LinearLayout>
+
+    <ProgressBar
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/loader"
+        android:layout_centerInParent="true"
+        android:visibility="gone"/>
+
+</RelativeLayout>

@@ -1,0 +1,113 @@
+package com.chaurasiamarriage.UI.Activity;
+
+
+
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.view.WindowInsetsControllerCompat;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
+
+import android.graphics.Color;
+import android.os.Build;
+import android.os.Bundle;
+import android.util.Log;
+import android.view.View;
+import android.widget.ProgressBar;
+
+
+import com.chaurasiamarriage.Adapter.NotificationAdapter;
+import com.chaurasiamarriage.Api.ApiClient;
+import com.chaurasiamarriage.Api.ServiceApi;
+import com.chaurasiamarriage.Model.request.NotificationModel;
+import com.chaurasiamarriage.R;
+import com.chaurasiamarriage.Utils.MyPreferences;
+
+import org.imaginativeworld.oopsnointernet.dialogs.signal.DialogPropertiesSignal;
+import org.imaginativeworld.oopsnointernet.dialogs.signal.NoInternetDialogSignal;
+
+import retrofit2.Call;
+import retrofit2.Callback;
+import retrofit2.Response;
+
+public class NotificationsActivity extends AppCompatActivity {
+    ProgressBar loader;
+    RecyclerView recyclerView;
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_notifications);
+        getSupportActionBar().hide();
+        getWindow().setStatusBarColor(Color.parseColor("#8c2b72")); // Your custom color for the status bar
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            // For API 23 and above, use WindowInsetsControllerCompat
+            WindowInsetsControllerCompat controller = new WindowInsetsControllerCompat(getWindow(), getWindow().getDecorView());
+            controller.setAppearanceLightStatusBars(false); // Set to false for white icons
+        } else {
+            // For older APIs, remove FLAG_LIGHT_STATUS_BAR to show white icons
+            int flags = getWindow().getDecorView().getSystemUiVisibility();
+            flags &= ~View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR; // Remove LIGHT_STATUS_BAR flag for white icons
+            getWindow().getDecorView().setSystemUiVisibility(flags);
+        }
+        loader = findViewById(R.id.loader);
+        loader.setVisibility(View.GONE);
+        recyclerView = findViewById(R.id.recyclerview);
+        recyclerView.setHasFixedSize(true);
+        recyclerView.setLayoutManager(new LinearLayoutManager(getApplicationContext(), LinearLayoutManager.VERTICAL, false));
+
+        NoInternetDialogSignal.Builder builder = new NoInternetDialogSignal.Builder(
+                NotificationsActivity.this,
+                getLifecycle()
+        );
+        DialogPropertiesSignal properties = builder.getDialogProperties();
+
+        properties.setNoInternetConnectionTitle(getResources().getString(R.string.app_name)); // Optional
+        // properties.setNoInternetConnectionMessage("Check your Internet connection and try again"); // Optional
+        builder.build();
+
+        notificationSentApi();
+    }
+
+    private void notificationSentApi() {
+        try {
+            MyPreferences preferences = new MyPreferences(getApplicationContext());
+            ServiceApi serviceApi = ApiClient.getClient().create(ServiceApi.class);
+            Call<NotificationModel> call = serviceApi.notification(preferences.getToken());
+            loader.setVisibility(View.VISIBLE);
+            call.enqueue(new Callback<NotificationModel>() {
+                @Override
+                public void onResponse(Call<NotificationModel> call, Response<NotificationModel> response) {
+                    if (response.body() != null) {
+                        if (response.body().getStatus()) {
+
+                            NotificationAdapter Adapter = new NotificationAdapter(response.body().getNotify(),NotificationsActivity.this);
+                            recyclerView.setHasFixedSize(true);
+                            recyclerView.setLayoutManager(new LinearLayoutManager(getApplicationContext(), LinearLayoutManager.VERTICAL, false));
+                            recyclerView.setAdapter(Adapter);
+
+                            loader.setVisibility(View.GONE);
+
+                            Log.d("response",""+response.body());
+                        } else {
+                            loader.setVisibility(View.GONE);
+
+                            Log.d("response",""+response.body());
+                            //  Toast.makeText(getApplicationContext(), "" + response.body().getMessage(), Toast.LENGTH_SHORT).show();
+                        }
+                    }
+                }
+
+                @Override
+                public void onFailure(Call<NotificationModel> call, Throwable t) {
+                    //  Toast.makeText(getApplicationContext(), t.getLocalizedMessage(), Toast.LENGTH_SHORT).show();
+                    loader.setVisibility(View.GONE);
+                    Log.d("Error", t.getLocalizedMessage());
+                }
+            });
+        }catch (Exception e){Log.e("Exception",e.getLocalizedMessage());}
+    }
+
+    public void callBackPressed(View view){
+        onBackPressed();
+    }
+}

@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/lay_1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#FBCBDC">
+
+            <ImageView
+                android:id="@+id/close"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_margin="10dp"
+                android:src="@drawable/ic_baseline_close_24"/>
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/verified"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="80dp"
+            android:padding="15dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="16dp"
+                android:text="Verify your profile to continue"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:textSize="11dp"
+                android:text="@string/it_is_mandatory"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"
+                android:textSize="10dp"
+                android:text="Securely verify using"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/voter_id"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:textSize="11dp"
+                    android:padding="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/card_round"
+                    android:text="Voter Id"/>
+                <TextView
+                    android:id="@+id/pan_card"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:textSize="11dp"
+                    android:padding="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/card_round"
+                    android:text="Pan Card"/>
+                <TextView
+                    android:id="@+id/passport"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:textSize="11dp"
+                    android:padding="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/card_round"
+                    android:text="Passport"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/driving_license"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:textSize="11dp"
+                    android:padding="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/card_round"
+                    android:text="Driving License"/>
+                <TextView
+                    android:id="@+id/aadhar_card"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:textStyle="normal"
+                    android:textSize="11dp"
+                    android:padding="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/card_round"
+                    android:text="Aadhar Card"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_margin="15dp"
+            android:textSize="12dp"
+            android:textColor="@color/black"
+            android:drawableLeft="@drawable/ic_baseline_star_24"
+            android:text="Also get additional contact views when you become a paid member"/>
+
+    </RelativeLayout>
+
+   <RelativeLayout
+       android:id="@+id/lay_2"
+       android:layout_width="match_parent"
+       android:layout_height="match_parent">
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="50dp"
+           android:background="#FBCBDC">
+
+           <ImageView
+               android:id="@+id/back"
+               android:layout_width="25dp"
+               android:layout_height="25dp"
+               android:layout_margin="10dp"
+               android:src="@drawable/ic_baseline_arrow_back_ios_24"/>
+       </LinearLayout>
+
+       <ImageView
+           android:layout_width="50dp"
+           android:layout_height="50dp"
+           android:layout_centerHorizontal="true"
+           android:layout_marginTop="20dp"
+           android:src="@drawable/verified"/>
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:layout_marginTop="80dp"
+           android:padding="15dp"
+           android:orientation="vertical">
+
+           <TextView
+               android:id="@+id/text1"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:textColor="@color/black"
+               android:textStyle="bold"
+               android:textSize="16dp"
+               android:text=""/>
+
+           <TextView
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:textColor="@color/black"
+               android:textStyle="normal"
+               android:textSize="11dp"
+               android:text="Your ID details are 100% secure &amp; will not be stored or visible on pranay bandhan"/>
+
+           <TextView
+               android:id="@+id/text2"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:textColor="@color/black"
+               android:textStyle="normal"
+               android:textSize="11dp"
+               android:layout_marginTop="10dp"
+               android:text=""/>
+
+           <EditText
+               android:id="@+id/name"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:singleLine="true"
+               android:textSize="14dp"
+               android:hint="Name"/>
+
+           <TextView
+               android:id="@+id/text3"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:textColor="@color/black"
+               android:textStyle="normal"
+               android:textSize="11dp"
+               android:layout_marginTop="10dp"
+               android:text=""/>
+
+           <EditText
+               android:id="@+id/id_number"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:singleLine="true"
+               android:textSize="14dp"
+               android:hint=""/>
+
+           <com.skydoves.elasticviews.ElasticButton
+               android:layout_width="wrap_content"
+               android:layout_height="40dp"
+               android:background="#E91E63"
+               app:button_cornerRadius="5dp"
+               android:text="Verify Now"
+               android:layout_marginTop="10dp"
+               android:textColor="@color/white"
+               android:id="@+id/verify"/>
+
+       </LinearLayout>
+
+   </RelativeLayout>
+
+</RelativeLayout>

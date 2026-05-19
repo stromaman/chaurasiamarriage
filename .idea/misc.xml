@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout-w1240dp/activity_login_page.xml" value="0.309375" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_about_me.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_change_password.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_chat.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_chat2.xml" value="0.25" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_chat_boat.xml" value="0.340625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_create_for.xml" value="0.25" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_explore.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_explore_profile.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_family_details.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_faqactivity.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_forgot_password.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_gallery.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_lifestyle.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_login.xml" value="0.25" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_login_page.xml" value="0.25" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_main.xml" value="0.25" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_membership_offers.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_navigation.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_notifications.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_order_summary.xml" value="0.25546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_otp.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_persnol_registration.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_phone_book.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_privacy_settings.xml" value="0.2" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_profile.xml" value="0.33" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_profile_contact.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_profile_list.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_profile_pic.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_rating.xml" value="0.25546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_registeration.xml" value="0.25" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_registration2.xml" value="0.25" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_registration3.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_registration4.xml" value="0.25" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_report_problem.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_settings.xml" value="0.25546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_show_gallery.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_spalsh.xml" value="0.25" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_story.xml" value="0.25546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_success_story.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_video_web_view.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_web.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/activity_your_cart.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/app_bar_navigation.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/bottom_callmsg_dialog.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/bottom_membership_dialog.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/chat_adapter_layout.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/faq_recycler.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/fragment_about_me.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/fragment_accepted.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/fragment_gallery.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/fragment_home.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/fragment_image.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/fragment_image2.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/fragment_image3.xml" value="0.3546875" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/fragment_intrested.xml" value="0.127734375" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/fragment_online.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/fragment_partner_preferences.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/fragment_slideshow.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/nav_header_navigation.xml" value="0.25" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/layout/video_dialog.xml" value="0.266015625" />
+        <entry key="..\:/Android projects/ChaurasiaMarriage/app/src/main/res/menu/activity_main_drawer.xml" value="0.266015625" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

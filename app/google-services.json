@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "212925648165",
+    "project_id": "chaurasia-marriage",
+    "storage_bucket": "chaurasia-marriage.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:212925648165:android:a56e16ba3b771bd7aa5ecc",
+        "android_client_info": {
+          "package_name": "com.chaurasiamarriage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-0szhWAHiLelvAdNv0PcMmEk5gxiE_cc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
